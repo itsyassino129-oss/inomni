@@ -1766,7 +1766,7 @@ export const blogPosts: BlogPost[] = [
 export const article05 = blogPosts[4];
 // article-06.ts
 
-const ARTICLE_STYLE_BLOCK = `
+const ARTICLE_STYLE_BLOCK_06 = `
 <style>
   .article-content { line-height: 1.75; color: #2d3748; font-size: 1.0625rem; }
   .article-content h2 { font-size: 1.65rem; margin-top: 2.5rem; margin-bottom: 1rem; color: #1a202c; font-weight: 700; }
@@ -1843,7 +1843,7 @@ export const article06 = {
   readTime: "13 min read",
   featured: true,
   content: `
-      ${ARTICLE_STYLE_BLOCK}
+      ${ARTICLE_STYLE_BLOCK_06}
 
       <div class="hero-callout">
         Finding the best IPTV subscription in the USA and UK can transform your home entertainment experience. Whether you enjoy live sports, movies, television shows, or international programming, choosing the right streaming service is essential for reliable and enjoyable entertainment. <strong>This guide explains everything you need to know before purchasing an IPTV subscription in 2026</strong>, compares the top options for both regions, and shows how DODO IPTV delivers real 4K streams with free setup support.
