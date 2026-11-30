@@ -1801,7 +1801,7 @@ const ARTICLE_STYLE_BLOCK_06 = `
 </style>
 `;
 
-const buildFAQItem = (
+const buildFAQItem06 = (
   question: string,
   answer: string,
   isOpen: boolean,
@@ -2176,14 +2176,19 @@ export const article06 = {
         <span class="faq-section-badge">06 Questions</span>
       </div>
 
-      <div class="faq-container">
-        ${buildFAQItem('Is IPTV legal in the USA and UK?', 'IPTV technology is legal in both the United States and the United Kingdom. However, the legality of a particular service depends on whether it has authorization to distribute the content it offers. Always choose a provider that holds proper distribution rights.', true, 0)}
-        ${buildFAQItem('Can I use IPTV on a Firestick?', 'Yes. Amazon Firestick supports compatible streaming applications that can be used with appropriate IPTV services. Installation takes under five minutes using the Downloader app.', false, 1)}
-        ${buildFAQItem('Do I need a VPN for IPTV?', 'A VPN is not generally required for IPTV. It may provide additional privacy, but it does not guarantee better streaming performance or make unauthorized content legal.', false, 2)}
-        ${buildFAQItem('Can I watch IPTV in 4K?', 'Yes, provided your subscription, streaming device, television, internet connection, and selected content support 4K resolution. A stable connection of at least 25 to 30 Mbps is recommended.', false, 3)}
-        ${buildFAQItem('Does IPTV require a satellite dish?', 'No. IPTV delivers content through an internet connection rather than a satellite dish, making it a flexible alternative to traditional cable or satellite television in both the US and UK.', false, 4)}
-        ${buildFAQItem('How much does an IPTV subscription cost?', 'IPTV subscription prices vary depending on the provider, subscription duration, available content, and included features. DODO IPTV plans start at $35 for three months, with the 12-month plan at $89 delivering the best value.', false, 5)}
-      </div>
+     <div class="faq-container">
+  ${buildFAQItem06('Is IPTV legal in the USA and UK?', 'IPTV technology is legal in both the United States and the United Kingdom. However, the legality of a particular service depends on whether it has authorization to distribute the content it offers. Always choose a provider that holds proper distribution rights.', true, 0)}
+
+  ${buildFAQItem06('Can I use IPTV on a Firestick?', 'Yes. Amazon Firestick supports compatible streaming applications that can be used with appropriate IPTV services. Installation takes under five minutes using the Downloader app.', false, 1)}
+
+  ${buildFAQItem06('Do I need a VPN for IPTV?', 'A VPN is not generally required for IPTV. It may provide additional privacy, but it does not guarantee better streaming performance or make unauthorized content legal.', false, 2)}
+
+  ${buildFAQItem06('Can I watch IPTV in 4K?', 'Yes, provided your subscription, streaming device, television, internet connection, and selected content support 4K resolution. A stable connection of at least 25 to 30 Mbps is recommended.', false, 3)}
+
+  ${buildFAQItem06('Does IPTV require a satellite dish?', 'No. IPTV delivers content through an internet connection rather than a satellite dish, making it a flexible alternative to traditional cable or satellite television in both the US and UK.', false, 4)}
+
+  ${buildFAQItem06('How much does an IPTV subscription cost?', 'IPTV subscription prices vary depending on the provider, subscription duration, available content, and included features. DODO IPTV plans start at $35 for three months, with the 12-month plan at $89 delivering the best value.', false, 5)}
+</div>
 
       <h2>Final Thoughts</h2>
 
