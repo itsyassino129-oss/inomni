@@ -1820,7 +1820,7 @@ const buildFAQItem06 = (
 </details>
 `;
 
-export const article06 = {
+export const article06: BlogPost = {
   id: "6",
   slug: "best-iptv-subscription-usa-uk-2026",
   title: `Best IPTV Subscription in USA & UK 2026: Complete Buying Guide`,
@@ -1839,7 +1839,7 @@ export const article06 = {
     "iptv usa uk comparison",
   ],
   image: "/img/blog/article-06/cover.webp",
-  category: "guide",
+  category: "tips" ,
   readTime: "13 min read",
   featured: true,
   content: `
