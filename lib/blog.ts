@@ -2203,3 +2203,4 @@ export const article06 = {
       <img src="/img/blog/article-06/image-03.webp" alt="Smartphone and TV remote on a table with a live IPTV broadcast playing on a mounted smart TV" class="article-image" />
     `,
 };
+blogPosts.push(article06);
