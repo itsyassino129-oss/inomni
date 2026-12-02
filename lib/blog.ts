@@ -2204,7 +2204,8 @@ export const article06: BlogPost = {
     `,
 };
 blogPosts.push(article06);
-{
+
+export const article07: BlogPost = {
     id: "7",
     slug: "best-iptv-for-live-sports",
     title: `Best IPTV for Live Sports in 2026: Watch Football, NFL, NBA & More`,
@@ -2674,5 +2675,8 @@ blogPosts.push(article06);
       <div class="hero-callout">
         <strong>Ready to explore your next streaming subscription?</strong> Discover the available <a href="/pricing" class="internal-link">DODO IPTV subscription plans</a> and find an option that suits your entertainment needs.
       </div>
+   
     `,
-  },
+};
+
+blogPosts.push(article07);
