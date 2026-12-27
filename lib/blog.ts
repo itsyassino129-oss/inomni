@@ -3241,3 +3241,285 @@ export const article09: BlogPost = {
 
 blogPosts.push(article09);
 
+export const article10: BlogPost = {
+  id: "10",
+  slug: "cheapest-iptv-subscriptions-australia-2027",
+  title: "Cheapest IPTV Subscriptions in Australia 2027: Prices, Sport and Free Trials",
+  description: "Compare Australian TV costs in AUD, from free apps to Kayo and Foxtel. Check 4K sport, catch-up TV and a 24-hour no-card IPTV trial before paying.",
+  excerpt: "Do you need a full year of live sport or just a few big weekends? Compare Australian IPTV plans, free TV apps, Kayo and Foxtel using your own viewing calendar.",
+  date: "2026-12-27",
+  author: "Alexis",
+  keywords: [
+    "cheap IPTV Australia 2027",
+    "cheapest IPTV subscription Australia",
+    "24-hour free trial IPTV no card Australia",
+    "IPTV catch-up TV Australia",
+    "Kayo and Foxtel alternatives",
+    "free Australian TV apps",
+    "4K sports streaming Australia",
+    "IPTV plans Australia monthly vs yearly",
+    "IPTV for Fire TV Stick Australia",
+    "IPTV Smarters Pro subscription Australia",
+    "TiviMate for Android TV",
+    "IPTV for Samsung Smart TV Australia",
+    "multi-room IPTV Australia",
+    "watch AFL and NRL online Australia",
+    "IPTV Australia no lock-in contract",
+    "Australian TV guide EPG time zone",
+    "NBN speed for 4K streaming",
+    "IPTV buffering at night",
+    "Australian TV channels online free",
+    "catch-up TV vs PVR",
+  ],
+  image: "/img/blog/article-10/cover.png",
+  category: "tips",
+  readTime: "20 min read",
+  featured: true,
+  content: `
+    ${ARTICLE_STYLE_BLOCK}
+
+    <div class="hero-callout">
+      <strong>Can you cut your TV bill by 70%?</strong> If you currently pay A$45.99 a month for Kayo Premium, your replacement needs to cost less than A$13.80 a month on average. Before switching, check whether it carries the matches you follow, in the resolution you expect, on all the screens you use.
+    </div>
+
+    <p>Start with last weekend. Which match did you watch live? Which show did you catch up on later? Was someone else watching on a second TV? Those three answers will tell you more about the cheapest IPTV subscription for your home than a list of thousands of channels.</p>
+
+    <h2>Which Australian IPTV plan is cheapest for the way you watch?</h2>
+
+    <p>If most of your week is local news, a couple of dramas and a Saturday match on free-to-air TV, start with the network apps. Your lowest subscription cost could be zero. If you follow a team through an entire season, a monthly sports pass may be worth paying for even when another service lists more channels.</p>
+
+    <p>The awkward case is the household that wants both. Picture a Saturday afternoon when the kids want a film, a parent wants the footy and someone else wants a replay of last night’s overseas match. You could pay for three connections. You could also use a free broadcaster app for one programme, an existing film subscription for another and a single paid sports stream for the third. Write down where those three programmes are actually available before paying a multi-room premium.</p>
+
+    <h3>What does an IPTV subscription include?</h3>
+
+    <p>IPTV means television delivered over an internet connection. When you compare offers online, the word can describe a live channel package, an app that plays streams supplied separately, or a service that also includes an on-demand library. That distinction matters at checkout. A one-off payment to unlock a player can leave you with an empty TV guide.</p>
+
+    <p>Look for three separate prices on the order page. The first is the service that supplies the channels. The second is any fee for the app you intend to use. The third is equipment, such as a streaming stick you might need for an older television. If a listing only describes the app, ask where the programming comes from before putting it in your budget.</p>
+
+    <h2>Australian TV prices for your 2027 budget</h2>
+    <p>These are Australian dollar prices checked on 27 December 2026. The annual figures show twelve payments at the listed monthly rate. Prices and promotions can change during 2027. The services cover different programmes and sports.</p>
+
+    <img src="/img/blog/article-10/cover.png" alt="Annual TV costs in Australia at December 2026 rates, with figures in the table below" class="article-image" width="1600" height="900" style="max-width:100%;height:auto" />
+
+    <div style="overflow-x:auto" role="region" aria-label="Australian TV price comparison" tabindex="0">
+      <table style="width:100%;text-align:left;border-spacing:12px;min-width:570px">
+        <thead><tr><th scope="col">Service</th><th scope="col">Monthly</th><th scope="col">12 months</th><th scope="col">Key condition</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Free-to-air apps</th><td>A$0</td><td>A$0</td><td>Internet costs still apply</td></tr>
+          <tr><th scope="row">Kayo Standard</th><td>A$29.99</td><td>A$359.88</td><td>One stream, up to HD</td></tr>
+          <tr><th scope="row">Kayo Premium</th><td>A$45.99</td><td>A$551.88</td><td>Two streams, selected sport in 4K</td></tr>
+          <tr><th scope="row">Foxtel Sport offer</th><td>A$65</td><td>A$780</td><td>Eligible new customers, 12 months by direct debit with iQ5</td></tr>
+          <tr><th scope="row">Foxtel Sport reference price</th><td>A$113</td><td>A$1,356</td><td>Before the advertised discount</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Confirm the latest <a class="internal-link" href="https://kayosports.com.au/help/s/article/How-much-does-a-Kayo-subscription-cost">Kayo plan prices</a> and <a class="internal-link" href="https://www.foxtel.com.au/shop/checkout/signup.html">Foxtel offer terms</a> before ordering. For an introductory deal, check the first bill after the offer ends.</p>
+
+    <h2>When does a cheaper IPTV plan actually save 70%?</h2>
+    <p>Take a hypothetical A$12 monthly plan. Over a year you would spend A$144, saving A$407.88 against twelve months of Kayo Premium. That works out to about 74%. Add a A$30 annual player fee and the saving drops to about 68%.</p>
+    <p>Now suppose you still need Kayo Premium for three months because the cheaper service lacks a competition you follow. Your total rises to A$311.97 including the player fee. The saving falls to about 43%. If you only buy sport during the season, compare against the number of months you actually paid for last year.</p>
+
+    <h2>Monthly vs annual IPTV subscriptions in Australia</h2>
+
+    <p>For a fair comparison, put the annual prepayment next to the price of the months you actually expect to watch. Suppose one service offers the same channels and one connection for A$18 a month or A$126 for a year. Dividing A$126 by A$18 gives seven. You break even at seven paid months. The annual offer starts saving money in month eight.</p>
+
+    <h3>A six-month footy season</h3>
+
+    <p>At A$18 a month, six payments total A$108. You keep A$18 in your pocket by paying monthly, even though the annual plan advertises an effective rate of just A$10.50 a month. Check the dates of the first and last fixtures. A final that falls a few days after renewal can turn six payments into seven.</p>
+
+    <h3>A household watching all year</h3>
+
+    <p>The same calculation changes if someone uses the service every week. Twelve A$18 payments cost A$216. The annual plan saves A$90 if you keep using it. That saving relies on the channels you care about staying available, so look at the provider’s written terms for channel changes and cancellations.</p>
+
+    <h3>What does “no lock-in contract” mean for your bill?</h3>
+
+    <p>Ask what happens if you cancel on day 40 of a prepaid year. Can you claim a refund for unused months, or does cancellation only switch off the next renewal? Check when the provider needs notice and where you can submit it. Save a copy of the confirmation with your receipt.</p>
+
+    <p>If checkout is in US dollars, compare the final AUD charge using your card provider’s conversion rate and applicable fees. An international offer showing a dollar sign can look cheaper than an Australian quote until you confirm the currency.</p>
+
+    <div class="info-box"><strong>Quick calculation for your own quote</strong><p>Add the plan, required player fees, equipment and any other subscriptions you must keep. Divide the total by the months you expect to watch. Use the same number of months for every quote. All prices in the monthly versus annual example above are illustrative.</p></div>
+
+    <h2>What can you watch for free in Australia?</h2>
+    <p>Search <a class="internal-link" href="https://freeview.com.au/get-freeview">Freeview Australia</a> for a show or fixture before paying for another app. It brings together listings from ABC iview, SBS On Demand, 7plus, 9Now and 10. Check the date, your local schedule and whether the listing offers a live stream, a replay or highlights.</p>
+    <p>For an AFL or NRL weekend, look up your team’s next three games. If two are already available free, the question becomes how much you would pay for the third. For international entertainment, browse the <a class="internal-link" href="/channels/international">international channel guide</a> separately.</p>
+
+    <h3>ABC iview, SBS On Demand, 7plus, 9Now and 10</h3>
+
+    <p>For an ABC series, open ABC iview and check the episode list. For a subtitled film, start with SBS On Demand and check the expiry date. With 7plus, 9Now and 10, it helps to search the programme name as well as the live schedule. An episode might be available to play even when you have missed the broadcast.</p>
+
+    <p>If a relative wants familiar channel numbers and a remote control, try opening the live guide from the TV home screen together. Can they find the evening news without typing? Can they return to live TV after an episode ends? For a shared TV, those two steps can matter more than the number of apps installed.</p>
+
+    <p>According to the <a class="internal-link" href="https://www.acma.gov.au/australias-tv-prominence-framework">Australian Communications and Media Authority</a>, prominence rules apply to eligible devices manufactured and supplied from 10 January 2026. If you bought an older model on sale, check its app store and supported software before assuming every service will be on the home screen.</p>
+
+    <h2>How to watch AFL, NRL and cricket online in Australia</h2>
+
+    <p>A sports fan’s most useful comparison tool is a fixture list. Start with the competition organiser, find the correct round and confirm the broadcaster for your location. Then check the broadcaster’s own app for the live event. A channel name alone leaves several questions open, especially for online coverage.</p>
+
+    <h3>AFL live streaming and local broadcasts</h3>
+
+    <p>Open the <a class="internal-link" href="https://www.afl.com.au/matches/broadcast-guide/television-programs">AFL television broadcast guide</a> and choose a home game and an away game. Check the local start time and whether the listing says live or delayed. If you plan to watch through 7plus, look for a stream of that fixture on the device you will use.</p>
+
+    <p>A useful test for a supporter in Perth is to check an east-coast afternoon game as well as a local evening game. Save both times in your calendar in Perth time. That makes it easier to see whether you actually need replay access or can watch both live.</p>
+
+    <h3>NRL on 9Now and paid sports services</h3>
+
+    <p>The <a class="internal-link" href="https://www.nrl.com/watch/live/live-app">NRL viewing guide</a> lists broadcast partners including Nine and Kayo. For a fan who watches whichever game is on, free coverage may be enough. For a fan following one club, count how often that club appears in the free schedule over the next month.</p>
+
+    <p>Suppose only two of the four games you want need a paid service. At the listed Kayo Standard rate, the extra games cost roughly A$15 each if they fit in one billing month. If you watch six other events during that month, the same subscription costs about A$3.75 per event across eight events.</p>
+
+    <h3>Cricket, Formula 1 and international football</h3>
+
+    <p>For cricket, check the exact series and format. Access to a domestic competition tells you little about an overseas Test tour. For motorsport, check qualifying and the race separately. For European football, search the competition as well as the club because a league match and a cup tie can appear on different services.</p>
+
+    <p>If your main reason for paying is a final, confirm how to watch that fixture separately before buying a season pass. A regular-season listing may not answer the question. Use the <a class="internal-link" href="/channels/sports">DODO sports channel guide</a> to identify channels of interest, then confirm event rights with the authorised broadcaster.</p>
+
+    <h2>Kayo vs Foxtel vs a lower-cost IPTV plan</h2>
+
+    <h3>When one Kayo stream is enough</h3>
+
+    <p>At the rates above, the difference between Standard and Premium is A$16 a month. For someone watching alone on a single HD screen, that comes to A$192 over a year. Before paying the difference for 4K, confirm that your most watched events are produced and carried in that format and that the device attached to the TV supports it.</p>
+
+    <h3>When to consider a Foxtel bundle</h3>
+
+    <p>The A$65 introductory example totals A$780 over twelve months. That is A$228.12 above twelve months of Kayo Premium at the listed price. Look at the entertainment subscriptions you could actually cancel if you chose the bundle. If you would keep them anyway, leave them in both budgets.</p>
+
+    <p>For a household that already pays A$20 a month for entertainment covered by the bundle, cancelling that separate expense would free up A$240 over a year. That narrowly covers the A$228.12 gap in this example. Check the specific shows, included tiers, contract and post-offer price before relying on the saving.</p>
+
+    <h3>When a cheaper quote deserves a trial</h3>
+
+    <p>Take a screenshot of your current bill and cross out everything the new quote would replace. Anything left on the page belongs in the new total. If the saving depends on cancelling a service your family will still use, revise the estimate before signing up.</p>
+
+    <h2>Four questions to ask before buying budget IPTV</h2>
+    <p>If you are comparing Digitalizard, Zest IPTV, StreamView IPTV or NexaStream, request the same details from each. We have not independently verified their Australian sports rights, trial terms or performance.</p>
+    <div class="feature-grid">
+      <div class="feature-card"><h3>What will I pay in AUD?</h3><p>Ask for the total today and at renewal, including any app licence, device fees and currency conversion. Prepaying for a year can leave you paying for months you never use.</p></div>
+      <div class="feature-card"><h3>Is my game included?</h3><p>Give the provider the competition, teams and date. Ask who is authorised to show the event in Australia and whether the specific feed is available in 4K.</p></div>
+      <div class="feature-card"><h3>Can we stream at once?</h3><p>Three registered devices may share one active stream. Ask whether two people can watch different live events at the same time.</p></div>
+      <div class="feature-card"><h3>What can I replay?</h3><p>Ask for a recent full match on the exact channel you want. Check when the replay becomes available and when it expires.</p></div>
+    </div>
+
+    <h2>Catch-up TV or PVR for an overnight kick-off?</h2>
+    <p>Imagine a match that starts at 3 am in Sydney in January. That is midnight in Perth. If you plan to watch it after work at 7 pm in Sydney, you need access at least 16 hours after kick-off. Choose a replay window with room for extra time and a late start.</p>
+    <p>Catch-up TV lets you select an earlier programme from the provider’s archive. A personal video recorder (PVR) lets you schedule a recording where supported. Check storage limits and recording permissions. If a plan advertises 48 or 72 hours of catch-up, test the sports channel itself. A replay of yesterday’s news tells you little about last night’s cricket.</p>
+
+    <h3>Fixing an IPTV guide that is one hour out</h3>
+
+    <p>An electronic programme guide (EPG) tells your player what is on now and next. If the programme on every channel is one hour ahead of the listing, first check the date, time and city on the TV or streaming stick. Then refresh the guide and compare it with a live news bulletin that displays the time.</p>
+
+    <p>Sydney and Melbourne observe daylight saving while Brisbane stays on Queensland time. In January, an 8 pm Sydney start is 7 pm in Brisbane and 5 pm in Perth. In July, an 8 pm Sydney start is 8 pm in Brisbane and 6 pm in Perth. A manual correction that worked in summer can put the guide out again in winter.</p>
+
+    <p>If just one channel is wrong, compare its city label with the station you are watching. Changing a global offset for one mismatched station can shift every correct channel. Send support the channel name, city, displayed programme and actual broadcast time so they can check the guide entry.</p>
+
+    <h3>How to watch a full replay without seeing the score</h3>
+
+    <p>During the trial, use a match whose result you already know. Try opening it through the team page, the replay library and the channel guide. Note which path takes you to the start without showing a final score. If the app has a hide-scores setting, check whether it also hides results in thumbnails and notifications.</p>
+
+    <h2>How to test a 24-hour IPTV trial without a credit card</h2>
+    <p>If a provider offers a no-card trial, confirm when the clock starts and whether the trial includes the same streams as the paid package. Activate it shortly before a busy evening. These are suggested checks you can run at home. They are not provider test results.</p>
+    <ol>
+      <li><strong>At 7:30 pm local time,</strong> play live sport for 30 minutes on your usual TV. Record each stall and how long it lasts. Try the same setup on a wired connection if Wi-Fi struggles.</li>
+      <li><strong>Change channels ten times.</strong> Time each switch until sound and picture are both playing. Count how often it takes longer than 1.5 seconds.</li>
+      <li><strong>Open a second stream</strong> if your plan allows it. Check the first screen for a drop in quality or an unexpected sign-out.</li>
+      <li><strong>Ask support a specific question</strong> about your local programme guide. Record how long it takes to receive a useful answer. You might set a personal target of 15 minutes.</li>
+      <li><strong>The following morning,</strong> find last night’s match. Try playing from the beginning and skipping to the second half without opening a score page.</li>
+    </ol>
+
+    <div class="info-box">
+      <strong>Check 4K playback on the TV itself.</strong> Kayo specifies at least 25 Mbps for a 4K stream and a compatible device. An on-screen 4K logo alone does not establish playback quality. Check the <a class="internal-link" href="https://kayosports.com.au/help/s/article/Troubleshooting-4K-on-Kayo">Kayo 4K troubleshooting guide</a> and run a speed test while other people are using the connection.
+    </div>
+
+    <h3>A trial log you can send to support</h3>
+
+    <p>A message such as “the picture froze three times between 8:10 and 8:25 pm in Adelaide on the living-room Fire TV Stick, but the same channel played on my phone over the same Wi-Fi” gives support something concrete to investigate. Include the app version, the channel and whether you were watching live or using catch-up. Leave out passwords and private playlist links.</p>
+
+    <p>When comparing two trials, repeat the same test at a similar time on the same device. One smooth morning on a mobile phone gives you little information about how the Saturday evening game will look on a 65-inch television.</p>
+
+    <h2>IPTV for Fire TV Stick, Android TV and Samsung Smart TV</h2>
+
+    <h3>Fire TV Stick and Fire TV Stick 4K</h3>
+
+    <p>Find the model name in the device settings before choosing an app. Ask the provider to confirm support for that exact model and the type of stream you want. Check the device’s official app store for the recommended player. If it is missing, resolve that question before purchasing a subscription.</p>
+
+    <p>During the trial, let the stick go to sleep and wake it with the remote. Reopen the app and try to find the channel you watched last. A setup that needs a fresh login after every restart becomes frustrating quickly, particularly on a TV shared by several people.</p>
+
+    <h3>Android TV, Google TV and TiviMate</h3>
+
+    <p>If you prefer a traditional grid showing what is on now and next, use the trial to build a short favourites list. Put the channels you watch most often next to one another, open the guide and scroll forward to the next live event. Check that the dates, programme names and replay icons agree with the service listing.</p>
+
+    <p>If you plan to use TiviMate, read the <a class="internal-link" href="/blog/what-is-tivimate">TiviMate player guide</a> first. Confirm which features require a separate purchase and whether your authorised service supplies a compatible sign-in method. Include the player cost in your first-year comparison.</p>
+
+    <h3>Samsung and LG Smart TVs</h3>
+
+    <p>A television’s model year matters when you are checking app support. Find the full model code, open the built-in app store and search for the exact player. If the search returns several similarly named apps, compare the publisher with the one named by your service.</p>
+
+    <p>For a wall-mounted TV with limited space behind it, check the spare HDMI ports and where an external device would get power. Include any streaming box, cable or adaptor in the cost of switching. A cheap monthly quote can take several months to recover those upfront costs.</p>
+
+    <h3>IPTV Smarters Pro, M3U playlists and account details</h3>
+
+    <p>A common question is whether an IPTV Smarters Pro subscription includes Australian channels. Check what the seller is providing. A player licence covers software features. Viewing access comes from a content service. Our <a class="internal-link" href="/blog/iptv-smarters-pro-subscription">IPTV Smarters Pro subscription guide</a> explains that distinction in more detail.</p>
+
+    <p>Some authorised services provide a playlist address. Others supply a server address and account credentials or require their own app. Check the accepted format before choosing a player. For a closer look at playlist terminology, read <a class="internal-link" href="/blog/what-is-m3u8-playlist">what an M3U8 playlist does</a>.</p>
+
+    <h2>Multi-room IPTV for two TVs or three screens</h2>
+
+    <p>Draw a simple timetable for the busiest hour in your home. At 7 pm the living-room TV is showing cricket and the bedroom TV is showing a movie. At 7:30 someone opens the same paid service on a tablet. That household needs three simultaneous streams for the overlap, even if it owns seven registered devices.</p>
+
+    <p>Now change one detail. The movie is playing on SBS On Demand and the tablet is using ABC iview. Only the cricket is using the paid package. In that case a single paid connection may cover the evening. Count how many streams use the same service at the same time.</p>
+
+    <h3>How much should a second stream cost?</h3>
+
+    <p>Imagine a one-stream quote of A$14 a month and a two-stream quote of A$20. The extra stream costs A$72 a year. If your family only needs it during a three-month overlap between two competitions, check whether you can upgrade temporarily and return to the lower tier. Three months at the higher rate would add A$18 instead.</p>
+
+    <p>Ask whether live channels and on-demand titles count towards the same limit. Also confirm the rules for different addresses if you travel between home and a holiday property. A multi-screen offer for one household may have separate conditions for viewing elsewhere.</p>
+
+    <h2>What NBN speed do you need for 4K sports streaming?</h2>
+
+    <p>For a rough estimate, use the 25 Mbps Kayo minimum above for each planned 4K stream. Two such streams would use a combined allowance of 50 Mbps before other activity. If your TV measures 43 Mbps at the time you watch, investigate the connection before paying for a second 4K screen. Other services can have different requirements.</p>
+
+    <p>The <a class="internal-link" href="https://www.accc.gov.au/media-release/households-receive-consistent-broadband-speeds-on-fixed-line-and-wireless-plans">ACCC broadband monitoring reports</a> track busy-period performance across Australian connections. For your own decision, measure the connection at the TV while the rest of the household uses the internet as usual. A morning test beside the router can miss the problem entirely.</p>
+
+    <h3>Why does IPTV buffer at night?</h3>
+
+    <p>Work through one change at a time. Start with the channel that buffered and try a second channel in the same app. Then play a different streaming service at a similar resolution on the same TV. Record the results before changing settings.</p>
+
+    <ul><li><strong>Only one event stalls.</strong> Ask whether there is an issue with that feed. Report the event and exact time.</li><li><strong>Every channel in one app stalls.</strong> Check the supported app version and try the same account on another supported device, stopping the first stream first.</li><li><strong>Multiple apps stall on one TV.</strong> Compare Wi-Fi with a wired connection where possible. Check whether another device in the same room behaves differently.</li><li><strong>Several devices struggle at once.</strong> Pause large downloads, run an evening speed test and share repeated results with your broadband provider.</li></ul>
+
+    <p>A lower-resolution stream can help you finish the match while investigating. If reducing the resolution fixes the immediate problem, repeat the original test at another time before deciding to upgrade your internet plan.</p>
+
+    <h2>How to compare an Australian IPTV quote before paying</h2>
+
+    <p>Send the same message to each provider so you can compare written answers. Replace the examples with your own city, television and competition.</p>
+
+    <div class="hero-callout">I’m in Brisbane and use a Samsung TV and a Fire TV Stick. I want to watch two different programmes at once and replay an overseas game the next evening. Can you confirm the Australian broadcaster for my fixture, the replay window, the total in AUD and the renewal date? Can I test those features for 24 hours without entering a card?</div>
+
+    <p>If the answer only gives a channel count, follow up with the date of the match and the name of the competition. Keep the terms for the plan you were actually offered. Check the <a class="internal-link" href="/refund-policy">DODO IPTV refund policy</a> if you are considering a DODO plan, or the equivalent terms from the provider you choose.</p>
+
+    <div class="faq-section-header">
+      <h2>Frequently Asked Questions</h2>
+      <span class="faq-section-badge">12 Questions</span>
+    </div>
+    <div class="faq-container">
+      ${buildFAQItem("What is the cheapest way to watch Australian TV online?", "Start with ABC iview, SBS On Demand, 7plus, 9Now and 10. If they cover your viewing list, you can avoid a monthly TV subscription.", true, 0)}
+      ${buildFAQItem("Does every IPTV plan include a 24-hour no-card trial?", "No. Check the payment screen, expiry time, available channels and renewal conditions before signing up.", false, 1)}
+      ${buildFAQItem("Can I watch every AFL or NRL game in 4K?", "Check the broadcaster listing for each fixture. Coverage and resolution depend on the event, your plan and your device.", false, 2)}
+      ${buildFAQItem("Should I keep my free TV apps after subscribing?", "Yes, if you use them. A network app can be a useful way to catch up on local programmes when a paid service has no replay.", false, 3)}
+      ${buildFAQItem("Is an annual IPTV subscription cheaper than monthly payments?", "Divide the annual total by the monthly rate for the same features. At A$126 a year versus A$18 a month, seven months cost the same and the annual option saves money from month eight.", false, 4)}
+      ${buildFAQItem("Can I watch live sport without a Foxtel bundle?", "Check the official fixture listing first. Some matches are on free broadcaster apps, while others require a separate sports subscription. Confirm streaming coverage for your location.", false, 5)}
+      ${buildFAQItem("Can I use one IPTV subscription on two televisions?", "Look for two simultaneous streams if both TVs will use the plan at once. If you move between rooms, one active stream may work provided both TVs can be registered.", false, 6)}
+      ${buildFAQItem("What is the difference between catch-up TV and a PVR?", "Catch-up uses a replay library supplied by the service. A PVR lets you arrange recordings on supported equipment or cloud storage. Confirm the retention period for each.", false, 7)}
+      ${buildFAQItem("Why is my Australian IPTV guide one hour ahead?", "Check the city and daylight saving settings on your device. Compare two stations with local broadcast times before adjusting the entire guide.", false, 8)}
+      ${buildFAQItem("Does a 4K Fire TV Stick make every channel 4K?", "No. You also need a 4K source, a compatible app, a suitable display and enough bandwidth for the stream.", false, 9)}
+      ${buildFAQItem("Can I keep IPTV costs down if I only watch finals?", "Check whether the final is free in your area. If you need a paid plan, count the billing periods that cover the fixtures and check the cancellation deadline.", false, 10)}
+      ${buildFAQItem("What should I check before switching from Kayo?", "List the fixtures you use Kayo for, including replays. Check each one against the replacement service and include the cost of any months you would still keep Kayo.", false, 11)}
+    </div>
+
+    <div class="hero-callout">
+      <strong>Comparing DODO IPTV with your current bill?</strong> Check the <a class="internal-link" href="/pricing">current plans</a> and <a class="internal-link" href="/support">ask support</a> to confirm your must-watch events, replay window, billing currency and simultaneous streams before you pay.
+    </div>
+  `,
+};
+
+blogPosts.push(article10);
+
+
