@@ -3349,9 +3349,9 @@ export const article10: BlogPost = {
       <tr><th scope="row">Foxtel Sport regular</th><td><span class="dt10-key" aria-hidden="true">Monthly</span><span>A$113</span></td><td><span class="dt10-key" aria-hidden="true">12 months</span><span>A$1,356</span></td><td><span class="dt10-key" aria-hidden="true">Conditions</span><span>Before the advertised discount</span></td></tr>
     </tbody></table></div>
 
-    <p>Confirm the latest <a class="internal-link" href="https://kayosports.com.au/help/s/article/How-much-does-a-Kayo-subscription-cost">Kayo plan prices</a> and <a class="internal-link" href="https://www.foxtel.com.au/shop/checkout/signup.html">Foxtel offer terms</a> before ordering. For an introductory deal, check the first bill after the offer ends.</p>
+    <p>The Kayo and Foxtel figures above are a snapshot of their published rates. For an introductory deal, check the first bill after the offer ends. Compare these costs with <a class="internal-link" href="#dodo10-plans">DODO TV prices by device</a> below.</p>
 
-    <h2>DODO IPTV plans for one, two or three screens</h2>
+    <h2 id="dodo10-plans">DODO IPTV plans for one, two or three screens</h2>
     <p>The <a class="internal-link" href="/pricing">DODO TV pricing page</a> lists prepaid totals in <strong>US dollars</strong>. The Australian services above are in Australian dollars. Check the AUD amount and any conversion fees before comparing costs. Each device listed below can stream at the same time.</p>
     <div class="dt10"><table aria-label="DODO TV prepaid prices in USD and equivalent monthly VIP cost"><thead><tr><th scope="col">Screens</th><th scope="col">3 months</th><th scope="col">6 months</th><th scope="col">12 months VIP</th><th scope="col">VIP per month</th></tr></thead><tbody>
       <tr><th scope="row">1 device</th><td><span class="dt10-key" aria-hidden="true">3 months</span><span>US$35</span></td><td><span class="dt10-key" aria-hidden="true">6 months</span><span>US$45</span></td><td><span class="dt10-key" aria-hidden="true">12 months VIP</span><span>US$59</span></td><td><span class="dt10-key" aria-hidden="true">VIP per month</span><span>US$4.92</span></td></tr>
@@ -3388,7 +3388,7 @@ export const article10: BlogPost = {
     <div class="info-box"><strong>Quick calculation for your own quote</strong><p>Add the plan, required player fees, equipment and any other subscriptions you must keep. Divide the total by the months you expect to watch. Use the same number of months for every quote. All prices in the monthly versus annual example above are illustrative.</p></div>
 
     <h2>What can you watch for free in Australia?</h2>
-    <p>Search <a class="internal-link" href="https://freeview.com.au/get-freeview">Freeview Australia</a> for a show or fixture before paying for another app. It brings together listings from ABC iview, SBS On Demand, 7plus, 9Now and 10. Check the date, your local schedule and whether the listing offers a live stream, a replay or highlights.</p>
+    <p>Search Freeview Australia for a show or fixture before paying for another app. It brings together listings from ABC iview, SBS On Demand, 7plus, 9Now and 10. Check the date, your local schedule and whether the listing offers a live stream, a replay or highlights.</p>
     <p>For an AFL or NRL weekend, look up your team’s next three games. If two are already available free, the question becomes how much you would pay for the third. For international entertainment, browse the <a class="internal-link" href="/channels/international">international channel guide</a> separately.</p>
 
     <h3>ABC iview, SBS On Demand, 7plus, 9Now and 10</h3>
@@ -3397,7 +3397,7 @@ export const article10: BlogPost = {
 
     <p>If a relative wants familiar channel numbers and a remote control, try opening the live guide from the TV home screen together. Can they find the evening news without typing? Can they return to live TV after an episode ends? For a shared TV, those two steps can matter more than the number of apps installed.</p>
 
-    <p>According to the <a class="internal-link" href="https://www.acma.gov.au/australias-tv-prominence-framework">Australian Communications and Media Authority</a>, prominence rules apply to eligible devices manufactured and supplied from 10 January 2026. If you bought an older model on sale, check its app store and supported software before assuming every service will be on the home screen.</p>
+    <p>According to the Australian Communications and Media Authority, prominence rules apply to eligible devices manufactured and supplied from 10 January 2026. If you bought an older model on sale, check its app store and supported software before assuming every service will be on the home screen.</p>
 
     <h2>How to watch AFL, NRL and cricket online in Australia</h2>
 
@@ -3405,13 +3405,13 @@ export const article10: BlogPost = {
 
     <h3>AFL live streaming and local broadcasts</h3>
 
-    <p>Open the <a class="internal-link" href="https://www.afl.com.au/matches/broadcast-guide/television-programs">AFL television broadcast guide</a> and choose a home game and an away game. Check the local start time and whether the listing says live or delayed. If you plan to watch through 7plus, look for a stream of that fixture on the device you will use.</p>
+    <p>Compare a home game and an away game on your local AFL schedule. Check the local start time and whether the listing says live or delayed. If you plan to watch through 7plus, look for a stream of that fixture on the device you will use.</p>
 
     <p>A useful test for a supporter in Perth is to check an east-coast afternoon game as well as a local evening game. Save both times in your calendar in Perth time. That makes it easier to see whether you actually need replay access or can watch both live.</p>
 
     <h3>NRL on 9Now and paid sports services</h3>
 
-    <p>The <a class="internal-link" href="https://www.nrl.com/watch/live/live-app">NRL viewing guide</a> lists broadcast partners including Nine and Kayo. For a fan who watches whichever game is on, free coverage may be enough. For a fan following one club, count how often that club appears in the free schedule over the next month.</p>
+    <p>The NRL viewing guide lists broadcast partners including Nine and Kayo. For a fan who watches whichever game is on, free coverage may be enough. For a fan following one club, count how often that club appears in the free schedule over the next month.</p>
 
     <p>Suppose only two of the four games you want need a paid service. At the listed Kayo Standard rate, the extra games cost roughly A$15 each if they fit in one billing month. If you watch six other events during that month, the same subscription costs about A$3.75 per event across eight events.</p>
 
@@ -3476,7 +3476,7 @@ export const article10: BlogPost = {
     </ol>
 
     <div class="info-box">
-      <strong>Check 4K playback on the TV itself.</strong> Kayo specifies at least 25 Mbps for a 4K stream and a compatible device. An on-screen 4K logo alone does not establish playback quality. Check the <a class="internal-link" href="https://kayosports.com.au/help/s/article/Troubleshooting-4K-on-Kayo">Kayo 4K troubleshooting guide</a> and run a speed test while other people are using the connection.
+      <strong>Check 4K playback on the TV itself.</strong> Kayo specifies at least 25 Mbps for a 4K stream and a compatible device. An on-screen 4K logo alone does not establish playback quality. Run a speed test while other people are using the connection. For help connecting your player, see the <a class="internal-link" href="/setup">DODO TV setup guide</a>.
     </div>
 
     <h3>A trial log you can send to support</h3>
@@ -3529,7 +3529,7 @@ export const article10: BlogPost = {
 
     <p>For a rough estimate, use the 25 Mbps Kayo minimum above for each planned 4K stream. Two such streams would use a combined allowance of 50 Mbps before other activity. If your TV measures 43 Mbps at the time you watch, investigate the connection before paying for a second 4K screen. Other services can have different requirements.</p>
 
-    <p>The <a class="internal-link" href="https://www.accc.gov.au/media-release/households-receive-consistent-broadband-speeds-on-fixed-line-and-wireless-plans">ACCC broadband monitoring reports</a> track busy-period performance across Australian connections. For your own decision, measure the connection at the TV while the rest of the household uses the internet as usual. A morning test beside the router can miss the problem entirely.</p>
+    <p>The ACCC broadband monitoring reports track busy-period performance across Australian connections. For your own decision, measure the connection at the TV while the rest of the household uses the internet as usual. A morning test beside the router can miss the problem entirely.</p>
 
     <h3>Why does IPTV buffer at night?</h3>
 
@@ -3573,6 +3573,7 @@ export const article10: BlogPost = {
 };
 
 blogPosts.push(article10);
+
 
 
 
