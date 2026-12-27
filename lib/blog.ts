@@ -3142,3 +3142,102 @@ export const article08: BlogPost = {
 };
 
 blogPosts.push(article08);
+
+export const article09: BlogPost = {
+  id: "9",
+  slug: "where-to-watch-korean-dramas-australia",
+  title: "Where to Watch Korean Dramas in Australia With English Subtitles",
+  description: "Compare free and paid ways to watch Korean dramas in Australia, find English subtitles on your TV and pick a K-drama for tonight.",
+  excerpt: "Looking for a free K-drama or a Korean romance to watch this weekend? Start with Viki, SBS On Demand or Netflix Australia and check the language options before episode one.",
+  date: "2026-12-27",
+  author: "Alexis",
+  keywords: [
+    "where to watch Korean dramas in Australia",
+    "watch K-dramas online free Australia",
+    "Korean dramas with English subtitles",
+    "Viki Australia",
+    "Korean shows on SBS On Demand",
+    "K-dramas on Netflix Australia",
+    "Korean romantic dramas",
+  ],
+  image: "/img/blog/article-09/cover.png",
+  category: "tips",
+  readTime: "4 min read",
+  featured: true,
+  content: `
+    ${ARTICLE_STYLE_BLOCK}
+
+    <div class="hero-callout">
+      <strong>Looking for a K-drama to watch in Australia tonight?</strong>
+      Try Viki if you have a particular series in mind, browse SBS On Demand for free viewing, or jump to our three picks below if you already have Netflix.
+    </div>
+
+    <p>Before you settle in for episode one, open the episode list. Check episode two and the finale as well as the premiere. If you see a padlock or a subscription badge, you’ll know how much of the story you can watch for free.</p>
+
+    <img src="/img/blog/article-09/cover.png" alt="A viewer browsing Korean dramas on a TV overlooking Sydney Harbour" class="article-image" width="1672" height="941" style="max-width:100%;height:auto" />
+
+    <h2>Where can you watch Korean dramas for free in Australia?</h2>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>Viki for a specific series</h3>
+        <p>Start with <a class="internal-link" href="https://www.viki.com/">Rakuten Viki</a> if you saw a clip online and want to find the full drama. Search for its English title first. If several results look familiar, match the cast and release year to the clip.</p>
+        <p>Viki offers <a class="internal-link" href="https://support.viki.com/hc/en-us/articles/201780204-Do-I-need-to-pay-to-watch-on-Viki">selected videos free with ads</a> in standard definition. Check the Australian listing for any episodes that require a pass.</p>
+      </div>
+      <div class="feature-card">
+        <h3>SBS On Demand for browsing</h3>
+        <p><a class="internal-link" href="https://www.sbs.com.au/ondemand/">SBS On Demand</a> is a free Australian streaming service. Search for “Korean” and check the programme details. If you want a series to follow all week, look for an episode list. If you only have tonight free, a film might be a better fit.</p>
+        <p>Check any expiry date before starting a long series. Allow enough time to finish the last few episodes.</p>
+      </div>
+    </div>
+
+    <h2>How to watch K-dramas with English subtitles on your TV</h2>
+
+    <p>If you want to hear the actors’ original voices while reading the dialogue in English, you’ll need two separate settings. Start an episode on the TV you plan to use and bring up the playback controls.</p>
+
+    <img src="/img/blog/article-09/image-01.png" alt="Example playback menu with Korean audio and English subtitles selected" class="article-image" width="1672" height="941" loading="lazy" decoding="async" style="max-width:100%;height:auto" />
+
+    <ol>
+      <li>Open the speech bubble or language menu in the player.</li>
+      <li>Under <strong>Audio</strong>, choose Korean or Korean Original.</li>
+      <li>Under <strong>Subtitles</strong>, choose English and resume playback.</li>
+    </ol>
+
+    <div class="info-box">
+      <strong>Prefer to listen in English?</strong> Look for English under Audio. A show can have English subtitles without an English dub. The menu above is an illustration. Your app may use different labels.
+    </div>
+
+    <h2>Three Korean dramas to try on Netflix Australia</h2>
+
+    <p>Choosing a first K-drama is easier when you know what kind of evening you want. Here are three places to start, with links to the Australian title pages so you can check availability.</p>
+
+    <h3>Hometown Cha-Cha-Cha for a slow Sunday</h3>
+    <p>A dentist leaves the city to open a practice in a coastal town. The local handyman seems to turn up wherever she goes, and the neighbours have opinions about everything. Try <a class="internal-link" href="https://www.netflix.com/au/title/81473182">Hometown Cha-Cha-Cha</a> if you enjoy a romance where the people next door are half the fun.</p>
+
+    <img src="/img/blog/article-09/image-02.png" alt="A smiling couple walking a bicycle through a Korean seaside village at sunset" class="article-image" width="1672" height="941" loading="lazy" decoding="async" style="max-width:100%;height:auto" />
+
+    <h3>Extraordinary Attorney Woo for a weeknight mystery</h3>
+    <p>Woo Young-woo is a young lawyer starting work at a large firm. In <a class="internal-link" href="https://www.netflix.com/au/title/81518991">Extraordinary Attorney Woo</a>, a detail that everyone else overlooks can change the direction of a case. Watch with someone who likes to guess which argument will win before the lawyers get there.</p>
+
+    <h3>Crash Landing on You for a weekend romance</h3>
+    <p>A paragliding accident leaves a South Korean heiress stranded in North Korea. An army officer helps her hide as she searches for a way back. The more time they spend together, the harder it becomes to decide what a happy ending would look like. Pick <a class="internal-link" href="https://www.netflix.com/au/title/81159258">Crash Landing on You</a> if you like suspense with your romance.</p>
+
+    <img src="/img/blog/article-09/image-03.png" alt="A romantic Korean drama on a television with the Sydney Opera House visible outside" class="article-image" width="1672" height="941" loading="lazy" decoding="async" style="max-width:100%;height:auto" />
+
+    <div class="faq-section-header">
+      <h2>Frequently Asked Questions</h2>
+      <span class="faq-section-badge">04 Questions</span>
+    </div>
+    <div class="faq-container">
+      ${buildFAQItem("Can I watch Korean dramas in Australia without Netflix?", "Yes. Check SBS On Demand and Viki for free options. Confirm that the series and episodes you want are available in Australia.", true, 0)}
+      ${buildFAQItem("Why can I find a trailer but not the full drama?", "Trailers and full episodes can have different regional availability. Open the official Australian listing and look for a playable episode rather than a preview.", false, 1)}
+      ${buildFAQItem("Are English subtitles the same as English dubbing?", "Subtitles display translated dialogue on screen. Dubbing replaces the spoken dialogue. Choose Korean audio and English subtitles to hear the original performances.", false, 2)}
+      ${buildFAQItem("Which K-drama should I watch first?", "For a gentle seaside romance, try Hometown Cha-Cha-Cha. For courtroom stories, start with Extraordinary Attorney Woo. For romance with higher stakes, try Crash Landing on You.", false, 3)}
+    </div>
+
+    <p>Prefer to watch a scheduled broadcast? Browse the <a href="/channels/international" class="internal-link">DODO IPTV international channel guide</a> for live TV options. For the on-demand series above, check the linked streaming services directly.</p>
+  `,
+};
+
+blogPosts.push(article09);
+
