@@ -3245,7 +3245,7 @@ export const article10: BlogPost = {
   id: "10",
   slug: "cheapest-iptv-subscriptions-australia-2027",
   title: "Cheapest IPTV Subscriptions in Australia 2027: Prices, Sport and Free Trials",
-  description: "Compare Australian TV costs in AUD, from free apps to Kayo and Foxtel. Check 4K sport, catch-up TV and a 24-hour no-card IPTV trial before paying.",
+  description: "Compare DODO IPTV plans in USD with Australian TV costs in AUD. Check 4K sport, catch-up TV and a 24-hour no-card IPTV trial before paying.",
   excerpt: "Do you need a full year of live sport or just a few big weekends? Compare Australian IPTV plans, free TV apps, Kayo and Foxtel using your own viewing calendar.",
   date: "2026-12-27",
   author: "Alexis",
@@ -3284,6 +3284,10 @@ export const article10: BlogPost = {
 
     <p>Start with last weekend. Which match did you watch live? Which show did you catch up on later? Was someone else watching on a second TV? Those three answers will tell you more about the cheapest IPTV subscription for your home than a list of thousands of channels.</p>
 
+
+
+    <img src="/img/blog/article-10/cover.png" alt="Cricket match on a television overlooking Sydney Harbour" class="article-image" width="1672" height="941" decoding="async" style="width:100%;max-width:100%;height:auto;display:block" />
+
     <h2>Which Australian IPTV plan is cheapest for the way you watch?</h2>
 
     <p>If most of your week is local news, a couple of dramas and a Saturday match on free-to-air TV, start with the network apps. Your lowest subscription cost could be zero. If you follow a team through an entire season, a monthly sports pass may be worth paying for even when another service lists more channels.</p>
@@ -3299,22 +3303,65 @@ export const article10: BlogPost = {
     <h2>Australian TV prices for your 2027 budget</h2>
     <p>These are Australian dollar prices checked on 27 December 2026. The annual figures show twelve payments at the listed monthly rate. Prices and promotions can change during 2027. The services cover different programmes and sports.</p>
 
-    <img src="/img/blog/article-10/cover.png" alt="Annual TV costs in Australia at December 2026 rates, with figures in the table below" class="article-image" width="1600" height="900" style="max-width:100%;height:auto" />
-
-    <div style="overflow-x:auto" role="region" aria-label="Australian TV price comparison" tabindex="0">
-      <table style="width:100%;text-align:left;border-spacing:12px;min-width:570px">
-        <thead><tr><th scope="col">Service</th><th scope="col">Monthly</th><th scope="col">12 months</th><th scope="col">Key condition</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Free-to-air apps</th><td>A$0</td><td>A$0</td><td>Internet costs still apply</td></tr>
-          <tr><th scope="row">Kayo Standard</th><td>A$29.99</td><td>A$359.88</td><td>One stream, up to HD</td></tr>
-          <tr><th scope="row">Kayo Premium</th><td>A$45.99</td><td>A$551.88</td><td>Two streams, selected sport in 4K</td></tr>
-          <tr><th scope="row">Foxtel Sport offer</th><td>A$65</td><td>A$780</td><td>Eligible new customers, 12 months by direct debit with iQ5</td></tr>
-          <tr><th scope="row">Foxtel Sport reference price</th><td>A$113</td><td>A$1,356</td><td>Before the advertised discount</td></tr>
-        </tbody>
-      </table>
+    <style>
+    .dt10{container-type:inline-size;margin:22px 0;color:#102348;background:#fff;border:1px solid #d6e0ef;border-radius:14px;overflow:hidden}
+    .dt10 table{border-collapse:collapse!important;table-layout:auto!important;margin:0!important;width:100%!important;min-width:0!important;font:inherit!important}
+    .dt10 table tr>th,.dt10 table tr>td{padding:14px 12px!important;border:0!important;border-bottom:1px solid #dfe6ef!important;text-align:left!important;vertical-align:middle!important;font-size:15px!important;line-height:1.45!important;color:#102348!important;background:transparent!important;word-break:normal!important}
+    .dt10 table thead tr>th{background:#0b1c56!important;color:white!important;font-weight:700!important;white-space:nowrap}
+    .dt10 table tbody tr:nth-child(even){background:#f3f7fc!important}
+    .dt10 table td:not(:last-child),.dt10 table th:not(:first-child){white-space:nowrap!important}
+    .dt10 td span:last-child{color:#102348!important;font-variant-numeric:tabular-nums}
+    .dt10 table td:nth-child(3) span:last-child{font-weight:700}
+    .dt10 .dt10-key{display:none!important}
+    @container (max-width:680px){
+      .dt10 table,.dt10 table tbody,.dt10 table tr,.dt10 table tbody tr>th{display:block!important;width:100%!important;box-sizing:border-box}
+      .dt10 table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+      .dt10 table tbody tr>th{background:#0b1c56!important;color:#fff!important;padding:10px 14px!important}
+      .dt10 table tbody tr>td{display:grid!important;grid-template-columns:40% 1fr;gap:8px;text-align:right!important;padding:9px 14px!important;white-space:normal!important}
+      .dt10 table .dt10-key{display:block!important;text-align:left;color:#485c73!important;font-size:14px}
+    }
+    @media (max-width:740px){
+      .dt10 table,.dt10 table tbody,.dt10 table tr,.dt10 table tbody tr>th{display:block!important;width:100%!important;box-sizing:border-box}
+      .dt10 table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+      .dt10 table tbody tr>th{background:#0b1c56!important;color:#fff!important;padding:10px 14px!important}
+      .dt10 table tbody tr>td{display:grid!important;grid-template-columns:40% 1fr;gap:8px;text-align:right!important;padding:9px 14px!important;white-space:normal!important}
+      .dt10 table .dt10-key{display:block!important;text-align:left;color:#485c73!important;font-size:14px}
+    }
+    </style>
+    <div style="background:#0b1c56;padding:20px;border-radius:15px;margin:20px 0">
+    <div style="font-weight:750;color:white;font-size:19px">Annual TV cost · AUD</div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin:15px 0 6px;font-size:15px"><span style="color:white">Free-to-air apps</span><span style="color:#ffdf75;font-weight:700">A$0</span></div>
+    <div aria-hidden="true" style="height:8px;background:#354673;border-radius:6px"><div style="height:100%;border-radius:6px;width:0.00%;background:#60dfcf"></div></div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin:15px 0 6px;font-size:15px"><span style="color:white">Kayo Standard</span><span style="color:#ffdf75;font-weight:700">A$359.88</span></div>
+    <div aria-hidden="true" style="height:8px;background:#354673;border-radius:6px"><div style="height:100%;border-radius:6px;width:26.54%;background:#60dfcf"></div></div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin:15px 0 6px;font-size:15px"><span style="color:white">Kayo Premium</span><span style="color:#ffdf75;font-weight:700">A$551.88</span></div>
+    <div aria-hidden="true" style="height:8px;background:#354673;border-radius:6px"><div style="height:100%;border-radius:6px;width:40.70%;background:#60dfcf"></div></div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin:15px 0 6px;font-size:15px"><span style="color:white">Foxtel Sport offer</span><span style="color:#ffdf75;font-weight:700">A$780</span></div>
+    <div aria-hidden="true" style="height:8px;background:#354673;border-radius:6px"><div style="height:100%;border-radius:6px;width:57.52%;background:#60dfcf"></div></div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin:15px 0 6px;font-size:15px"><span style="color:white">Foxtel Sport regular</span><span style="color:#ffdf75;font-weight:700">A$1,356</span></div>
+    <div aria-hidden="true" style="height:8px;background:#354673;border-radius:6px"><div style="height:100%;border-radius:6px;width:100.00%;background:#60dfcf"></div></div>
     </div>
+    <div class="dt10"><table aria-label="Australian TV costs in AUD"><thead><tr><th scope="col">Service</th><th scope="col">Monthly</th><th scope="col">12 months</th><th scope="col">Conditions</th></tr></thead><tbody>
+      <tr><th scope="row">Free-to-air apps</th><td><span class="dt10-key" aria-hidden="true">Monthly</span><span>A$0</span></td><td><span class="dt10-key" aria-hidden="true">12 months</span><span>A$0</span></td><td><span class="dt10-key" aria-hidden="true">Conditions</span><span>Internet costs still apply</span></td></tr>
+      <tr><th scope="row">Kayo Standard</th><td><span class="dt10-key" aria-hidden="true">Monthly</span><span>A$29.99</span></td><td><span class="dt10-key" aria-hidden="true">12 months</span><span>A$359.88</span></td><td><span class="dt10-key" aria-hidden="true">Conditions</span><span>One stream, up to HD</span></td></tr>
+      <tr><th scope="row">Kayo Premium</th><td><span class="dt10-key" aria-hidden="true">Monthly</span><span>A$45.99</span></td><td><span class="dt10-key" aria-hidden="true">12 months</span><span>A$551.88</span></td><td><span class="dt10-key" aria-hidden="true">Conditions</span><span>Two streams, selected sport in 4K</span></td></tr>
+      <tr><th scope="row">Foxtel Sport offer</th><td><span class="dt10-key" aria-hidden="true">Monthly</span><span>A$65</span></td><td><span class="dt10-key" aria-hidden="true">12 months</span><span>A$780</span></td><td><span class="dt10-key" aria-hidden="true">Conditions</span><span>Eligible new customers, 12 months by direct debit with iQ5</span></td></tr>
+      <tr><th scope="row">Foxtel Sport regular</th><td><span class="dt10-key" aria-hidden="true">Monthly</span><span>A$113</span></td><td><span class="dt10-key" aria-hidden="true">12 months</span><span>A$1,356</span></td><td><span class="dt10-key" aria-hidden="true">Conditions</span><span>Before the advertised discount</span></td></tr>
+    </tbody></table></div>
 
     <p>Confirm the latest <a class="internal-link" href="https://kayosports.com.au/help/s/article/How-much-does-a-Kayo-subscription-cost">Kayo plan prices</a> and <a class="internal-link" href="https://www.foxtel.com.au/shop/checkout/signup.html">Foxtel offer terms</a> before ordering. For an introductory deal, check the first bill after the offer ends.</p>
+
+    <h2>DODO IPTV plans for one, two or three screens</h2>
+    <p>The <a class="internal-link" href="/pricing">DODO TV pricing page</a> lists prepaid totals in <strong>US dollars</strong>. The Australian services above are in Australian dollars. Check the AUD amount and any conversion fees before comparing costs. Each device listed below can stream at the same time.</p>
+    <div class="dt10"><table aria-label="DODO TV prepaid prices in USD and equivalent monthly VIP cost"><thead><tr><th scope="col">Screens</th><th scope="col">3 months</th><th scope="col">6 months</th><th scope="col">12 months VIP</th><th scope="col">VIP per month</th></tr></thead><tbody>
+      <tr><th scope="row">1 device</th><td><span class="dt10-key" aria-hidden="true">3 months</span><span>US$35</span></td><td><span class="dt10-key" aria-hidden="true">6 months</span><span>US$45</span></td><td><span class="dt10-key" aria-hidden="true">12 months VIP</span><span>US$59</span></td><td><span class="dt10-key" aria-hidden="true">VIP per month</span><span>US$4.92</span></td></tr>
+      <tr><th scope="row">2 devices</th><td><span class="dt10-key" aria-hidden="true">3 months</span><span>US$45</span></td><td><span class="dt10-key" aria-hidden="true">6 months</span><span>US$65</span></td><td><span class="dt10-key" aria-hidden="true">12 months VIP</span><span>US$79</span></td><td><span class="dt10-key" aria-hidden="true">VIP per month</span><span>US$6.58</span></td></tr>
+      <tr><th scope="row">3 devices</th><td><span class="dt10-key" aria-hidden="true">3 months</span><span>US$59</span></td><td><span class="dt10-key" aria-hidden="true">6 months</span><span>US$79</span></td><td><span class="dt10-key" aria-hidden="true">12 months VIP</span><span>US$99</span></td><td><span class="dt10-key" aria-hidden="true">VIP per month</span><span>US$8.25</span></td></tr>
+    </tbody></table></div>
+    <p>For one screen, the Starter Pass costs US$35 for three months and the Standard Pass costs US$45 for six. Two six-month passes cost US$90 in total. The 12-month Ultimate US VIP pass costs US$59, saving US$31 over those two passes at the listed rates. The US$4.92 monthly figure is an average. You pay the full US$59 upfront, with no automatic renewal.</p>
+    <h3>What does DODO TV include?</h3>
+    <p>DODO lists 36,000+ live channels, 120,000+ movies and TV shows, an electronic programme guide, live chat support and up to 4K at 60 fps on supported feeds and devices. VIP includes seven-day catch-up on eligible channels. Check <a class="internal-link" href="/channels/australian">Australian channel availability</a> and confirm local sports coverage and replay rights for the specific match you want.</p>
+    <div class="hero-callout"><strong>Try DODO TV on your own screen.</strong> <a class="internal-link" href="/free-trial">Request a free 24-hour trial</a> to check the picture, programme guide and replay access. When you’re ready, <a class="internal-link" href="/pricing#pricing-section">choose your device count and plan</a>.</div>
 
     <h2>When does a cheaper IPTV plan actually save 70%?</h2>
     <p>Take a hypothetical A$12 monthly plan. Over a year you would spend A$144, saving A$407.88 against twelve months of Kayo Premium. That works out to about 74%. Add a A$30 annual player fee and the saving drops to about 68%.</p>
@@ -3401,6 +3448,9 @@ export const article10: BlogPost = {
 
     <h2>Catch-up TV or PVR for an overnight kick-off?</h2>
     <p>Imagine a match that starts at 3 am in Sydney in January. That is midnight in Perth. If you plan to watch it after work at 7 pm in Sydney, you need access at least 16 hours after kick-off. Choose a replay window with room for extra time and a late start.</p>
+
+    <img src="/img/blog/article-10/image-02.png" alt="Viewer watching a football replay at home in the morning" class="article-image" width="1672" height="941" loading="lazy" decoding="async" style="width:100%;max-width:100%;height:auto;display:block" />
+
     <p>Catch-up TV lets you select an earlier programme from the provider’s archive. A personal video recorder (PVR) lets you schedule a recording where supported. Check storage limits and recording permissions. If a plan advertises 48 or 72 hours of catch-up, test the sports channel itself. A replay of yesterday’s news tells you little about last night’s cricket.</p>
 
     <h3>Fixing an IPTV guide that is one hour out</h3>
@@ -3440,6 +3490,8 @@ export const article10: BlogPost = {
     <h3>Fire TV Stick and Fire TV Stick 4K</h3>
 
     <p>Find the model name in the device settings before choosing an app. Ask the provider to confirm support for that exact model and the type of stream you want. Check the device’s official app store for the recommended player. If it is missing, resolve that question before purchasing a subscription.</p>
+
+    <img src="/img/blog/article-10/image-03.png" alt="Streaming box, remote control and Ethernet cable beside a television" class="article-image" width="1672" height="941" loading="lazy" decoding="async" style="width:100%;max-width:100%;height:auto;display:block" />
 
     <p>During the trial, let the stick go to sleep and wake it with the remote. Reopen the app and try to find the channel you watched last. A setup that needs a fresh login after every restart becomes frustrating quickly, particularly on a TV shared by several people.</p>
 
@@ -3521,5 +3573,6 @@ export const article10: BlogPost = {
 };
 
 blogPosts.push(article10);
+
 
 
